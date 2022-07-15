@@ -2,7 +2,7 @@
 
 ### Future plans and thoughts:
 
-I want to make the length of each sprint variable. For example, the user can say "actually never-mind, I want my sprints to be in one week increments and change that.
+I want to make the length of each sprint variable. For example, the user can say "actually never-mind, I want my sprints to be in one week increments" and change that.
 
 The logic behind this sort of hurts my head to think about. There two 'types' essentially of tasks, ones with due dates and ones without due dates. Let's say a user has a sprint with two items, both with no due dates, and they switch the sprint length from 2 weeks to 1 week. What governs which sprint those tasks should be put in?
 
