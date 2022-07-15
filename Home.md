@@ -1,4 +1,4 @@
-# ### # Welcome to the Personile wiki!
+# Welcome to the Personile wiki!
 
 ### Future plans and thoughts:
 
