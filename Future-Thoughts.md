@@ -26,3 +26,6 @@ I really want to include machine learning into this application in some way. I h
 
 ## Class sync ideas
 So originally I had wanted to create an application where students could post homework and tests and other students could connect with them to help study/etc. This didn't happen but that idea makes me think of another thing to potentially add to this application. Let's call it - "Class sync" It can be a data structure that someone populates with info about a class and invites the students to. It can have an admin (could be a teacher or an ambitious student) and it can then have all of the due dates and such for the class. These can then be synced into whatever boards on their application the student wants so that they can have these events on their boards and plan around them.
+
+## Message Boards/Comments
+I am thinking of adding a section to each board that allows users to message with in a board. The message can be linked to a specific task or mention other users (have to devise a notification system for this). Also I want the tasks to be able to have comments which will be show in the side bar when the task accordion is expanded. Need to research more about messaging data structures and obviously this will have to come after the multi-user board features are added
