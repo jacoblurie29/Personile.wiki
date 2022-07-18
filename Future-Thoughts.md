@@ -1,3 +1,4 @@
+## Sprint Length and Bridge Tasks
 I want to make the length of each sprint variable. For example, the user can say "actually never-mind, I want my sprints to be in one week increments" and change that.
 
 The logic behind this sort of hurts my head to think about. There two 'types' essentially of tasks, ones with due dates and ones without due dates. Let's say a user has a sprint with two items, both with no due dates, and they switch the sprint length from 2 weeks to 1 week. What governs which sprint those tasks should be put in?
@@ -10,13 +11,18 @@ The above challenge is optimal because it will allow users to have full control 
 
 My other thought for this is to change the relationship between parent/child sprint/task to a many-to-many relationship. Where each task has many sprints and each sprint has many tasks. This would make the bridging process way easier but would involve a heavy rewrite of the backend.
 
+## Collaborative Features
 The necessity for the grouping features comes from my desire for this to be a collaborative app. The more I think about this, the more I want to shape it into a project management software aimed directly at students. There are tons of project management softwares out there (monday.com, asana, Azure, etc.) but none of them are primarily aimed at students, at least not one that follows the "Agile/Kanban" style of organization. I want students to be able to invite their friends and organize their projects on the boards. Which begs the necessity of the grouping feature.
 
-Since I'm on the topic of future plans, I do want to write down three more things that are in my head about this application.
 
-1. In the future, I want to be able to add "one day events" similar to a calendar style event which could signal a deadline, a presentation, etc. This can bring in a more "calendar-style" feel and approach to it so that it doesn't feel so business-y When you add an event, you can be given the immediate option to add tasks to that event which can be assigned to sprints so that you can stay on top of things.
-2. Also, I want to come up with algorithm that can recommend sprint length to the users. I think that is what can really set this application apart. Imagine you write the details and due date of a project (which can also be indefinite) and the app says "Sprint length: 5 days (reccommended)" and then has a custom feature where the users can enter in their own length
-3. I really want to include machine learning into this application in some way. I have ZERO idea how to, but I have read some sources/documentation on implementing it as well as some potentially real-world application examples in web apps so that will be something I can implement way in the future.
+## One day events
+In the future, I want to be able to add "one day events" similar to a calendar style event which could signal a deadline, a presentation, etc. This can bring in a more "calendar-style" feel and approach to it so that it doesn't feel so business-y When you add an event, you can be given the immediate option to add tasks to that event which can be assigned to sprints so that you can stay on top of things.
+
+## Recommend sprint length algorithm
+Also, I want to come up with algorithm that can recommend sprint length to the users. I think that is what can really set this application apart. Imagine you write the details and due date of a project (which can also be indefinite) and the app says "Sprint length: 5 days (recommended)" and then has a custom feature where the users can enter in their own length
+
+## Machine learning thoughts
+I really want to include machine learning into this application in some way. I have ZERO idea how to, but I have read some sources/documentation on implementing it as well as some potentially real-world application examples in web apps so that will be something I can implement way in the future.
+
+## Class sync ideas
 So originally I had wanted to create an application where students could post homework and tests and other students could connect with them to help study/etc. This didn't happen but that idea makes me think of another thing to potentially add to this application. Let's call it - "Class sync" It can be a data structure that someone populates with info about a class and invites the students to. It can have an admin (could be a teacher or an ambitious student) and it can then have all of the due dates and such for the class. These can then be synced into whatever boards on their application the student wants so that they can have these events on their boards and plan around them.
-
-### Lot's of ways to go with the app and lots of work to do. Hopefully I learn some good UI tips because I'm spending 70% of my time playing with pixels. Back to work!
