@@ -19,7 +19,10 @@
 5. Refactor MappingExtensions.cs
 >* Add new data to be mapped correctly
 
-6. Migrate new data
+6. Include new data in context queries
+>* Use the LINQ syntax to include the new tables in any queries regarding it in the controllers
+
+7. Migrate new data
 >* Delete migrations folder
 >* Delete database
 >* dotnet ef migrations add [Name] -o Data/Migrations
