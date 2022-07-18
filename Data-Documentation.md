@@ -32,4 +32,10 @@
 
 ## Frontend
 
-1. Test
+1. Add model
+>* Field must match the names of the entity props in the backend
+>* Do not include parent entities
+>* Naming: [entityName].ts
+>* Use Json2Ts website converter
+
+2. 
