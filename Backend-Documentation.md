@@ -3,10 +3,24 @@
 ### Steps:
 
 1. Create Entity (api)
+>* Include relationships (parent entity and parent entity id)
+>* Naming: [Entity Name]Entity.cs
+
 2. Create DTO (api)
+>* Do not include relationships (only child entities)
+>* Naming: [EntityName]Dto.cs
+
 3. Edit DbInitializer.cs (api)
+>* Add new test data
+>* Refactor old data to match changes
+
 4. Add to PersonileContext.cs (api)
+>* Override model builder and give relationships (HasOne, WithMany, OnDelete, etc.)
+>* Give access: public DbSet<[EntityName]> [TableName] { get; set; }
+
 5. Refactor MappingExtensions.cs
+>* Add new data to be mapped correctly
+
 6. Migrate new data
 >* Delete migrations folder
 >* Delete database
