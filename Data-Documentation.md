@@ -1,4 +1,6 @@
-## Creating new entities
+# Creating new entities
+
+## Backend
 
 1. Create Entity (api)
 >* Include relationships (parent entity and parent entity id)
@@ -27,3 +29,7 @@
 >* Delete database
 >* dotnet ef migrations add [Name] -o Data/Migrations
 >* dotnet watch run
+
+## Frontend
+
+1. Test
