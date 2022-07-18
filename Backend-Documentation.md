@@ -8,7 +8,7 @@
 4. Add to PersonileContext.cs (api)
 5. Refactor MappingExtensions.cs
 6. Migrate new data
-* Delete migrations folder
-* Delete database
-* dotnet ef migrations add [Name] -o Data/Migrations
-* dotnet watch run
+>* Delete migrations folder
+>* Delete database
+>* dotnet ef migrations add [Name] -o Data/Migrations
+>* dotnet watch run
