@@ -1,7 +1,5 @@
 ## Creating new entities
 
-### Steps:
-
 1. Create Entity (api)
 >* Include relationships (parent entity and parent entity id)
 >* Naming: [Entity Name]Entity.cs
