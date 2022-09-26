@@ -37,5 +37,3 @@
 >* Do not include parent entities
 >* Naming: [entityName].ts
 >* Use [Json2Ts](http://json2ts.com/) website converter
-
-2. 
