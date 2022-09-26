@@ -29,3 +29,11 @@ So originally I had wanted to create an application where students could post ho
 
 ## Message Boards/Comments
 I am thinking of adding a section to each board that allows users to message with in a board. The message can be linked to a specific task or mention other users (have to devise a notification system for this). Also I want the tasks to be able to have comments which will be show in the side bar when the task accordion is expanded. Need to research more about messaging data structures and obviously this will have to come after the multi-user board features are added
+
+## Summary Page
+Thinking about creating a summary/backlog page (a page with all the tasks that a user can edit, add, and move them to specific sprints). Adding will happen at the top since this is a top down sorted list. Don’t know how to sort them yet. Probably need to modify backend data to create an “order” variable. Thinking potentially to make the sprint page a two-sectioned page (maybe tabbed) with the back log and sprint columns as the two ways of displaying the data. Top right corner could have a two section rounded button that says “Sprint view” and “Summary View”. This can be expanded in the future to add more views of the data (drop down in the future).
+
+Probably a new card view will have to be created with action buttons and an expandable pain for the information. Will use React router as function for editing the task. Should look the same as the column cards except written out horizontally instead of vertically.
+
+## Original Tasks Creation Page
+There should be a new page that allows you to populate the creation of a board with preliminary tasks. This could almost be like an activity that has to be completed by the author of the board so that the board starts off with some details.
