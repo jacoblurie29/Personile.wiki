@@ -1,3 +1,5 @@
+## This is just a page of past and future thoughts for the project
+
 ## Sprint Length and Bridge Tasks
 I want to make the length of each sprint variable. For example, the user can say "actually never-mind, I want my sprints to be in one week increments" and change that.
 
