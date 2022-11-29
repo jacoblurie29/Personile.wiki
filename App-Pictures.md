@@ -7,7 +7,7 @@
 # Dashboard
 ![Screen Shot 2022-11-28 at 9 59 32 PM](https://user-images.githubusercontent.com/19592236/204436654-9c8700e2-01d6-4d66-b18c-c6326cbbc1f9.png)
 <img width="1681" alt="Screen Shot 2022-11-28 at 10 06 49 PM" src="https://user-images.githubusercontent.com/19592236/204436661-30731750-4798-4431-ace1-c30d9aef779c.png">
-![Screen Shot 2022-11-28 at 9 58 32 PM](https://user-images.githubusercontent.com/19592236/204436647-eeca9cdf-bf68-4eb5-9993-24332e5ef8a8.png)
+
 ![Screen Shot 2022-11-28 at 9 58 47 PM](https://user-images.githubusercontent.com/19592236/204436649-ac48d493-5b07-4aa5-9ef9-96480267cae1.png)
 ![Screen Shot 2022-11-28 at 9 58 58 PM](https://user-images.githubusercontent.com/19592236/204436652-b7893a71-036d-4290-94de-03b8d957f4fa.png)
 ![Screen Shot 2022-11-28 at 9 59 07 PM](https://user-images.githubusercontent.com/19592236/204436653-3da75d97-676b-428a-b016-df912f8ddc32.png)
