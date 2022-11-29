@@ -1,8 +1,8 @@
-#Home Page
+# Home Page
 ![Screen Shot 2022-11-28 at 10 00 39 PM](https://user-images.githubusercontent.com/19592236/204436655-a00b8416-1149-4308-826b-f7f7e6d4b8d1.png)
-#Login
+# Login
 ![Screen Shot 2022-11-28 at 10 00 47 PM](https://user-images.githubusercontent.com/19592236/204436656-bd8e222e-1b62-4362-8922-76d04b116c9c.png)
-#Register
+# Register
 ![Screen Shot 2022-11-28 at 10 00 59 PM](https://user-images.githubusercontent.com/19592236/204436657-87fdb974-33eb-4260-9d57-30e8a6b66340.png)
 ![Screen Shot 2022-11-28 at 9 58 32 PM](https://user-images.githubusercontent.com/19592236/204436647-eeca9cdf-bf68-4eb5-9993-24332e5ef8a8.png)
 ![Screen Shot 2022-11-28 at 9 58 47 PM](https://user-images.githubusercontent.com/19592236/204436649-ac48d493-5b07-4aa5-9ef9-96480267cae1.png)
