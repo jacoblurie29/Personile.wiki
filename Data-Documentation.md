@@ -1,6 +1,6 @@
 # Creating new entities
 
-###### These are just notes for future use
+These are just notes for future use
 
 ## Backend
 
