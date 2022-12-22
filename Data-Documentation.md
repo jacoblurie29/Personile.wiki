@@ -1,5 +1,7 @@
 # Creating new entities
 
+###### These are just notes for future use
+
 ## Backend
 
 1. Create Entity (api)
